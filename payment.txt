@@ -1,7 +1,1 @@
-code 2
-<<<<<<< HEAD
-3
-        asdkfjalsd
-=======
-3
->>>>>>> 182a7b69da84ef34a0e94352c4f150ebf204567b
+alskdjalsdfjsad
