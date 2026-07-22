@@ -1,4 +1,9 @@
+<<<<<<< HEAD
  alsdfasdf al
 SDFSDK
 ASD;FAS
 skdjalsdfjsad
+=======
+ payment
+confi 
+>>>>>>> af92042380a999cadcf5603a312e2124fb4feca5
